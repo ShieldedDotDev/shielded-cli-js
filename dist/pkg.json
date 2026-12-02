@@ -18,7 +18,7 @@
     "license": "MIT",
     "homepage": "https://github.com/ShieldedDotDev/shielded-cli-js",
     "devDependencies": {
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "@types/node-fetch": "^2.6.2",
         "oxfmt": "^0.75.0",
         "oxlint": "^1.90.0",
