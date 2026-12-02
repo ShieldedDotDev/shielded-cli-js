@@ -18,17 +18,17 @@
     "license": "MIT",
     "homepage": "https://github.com/ShieldedDotDev/shielded-cli-js",
     "devDependencies": {
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "@types/node-fetch": "^2.6.2",
         "oxfmt": "^0.80.0",
-        "oxlint": "^1.90.0",
+        "oxlint": "^1.95.0",
         "typescript": "^7.0.2"
     },
     "bin": {
         "shielded": "dist/bin.js"
     },
     "dependencies": {
-        "commander": "^15.0.0",
+        "commander": "^15.1.0",
         "node-fetch": "^2.6.13"
     },
     "engines": {
