@@ -5,6 +5,10 @@ updates:
   schedule:
     interval: quarterly
   versioning-strategy: "increase"
+  groups:
+    oxc:
+      patterns:
+        - "ox*"
   ignore:
     # ignore all GitHub linguist patch updates
     - dependency-name: "node-fetch"
