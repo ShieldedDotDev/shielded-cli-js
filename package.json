@@ -22,7 +22,7 @@
     "@types/node-fetch": "^2.6.2",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "bin": {
     "shielded": "dist/bin.js"
